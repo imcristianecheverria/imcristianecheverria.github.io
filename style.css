@@ -1,0 +1,146 @@
+body {
+    font-family: 'Public Sans', sans-serif;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 0 20px;
+    color: #1a1a1a;
+    background-color: #fff;
+    font-size: 15px;
+}
+
+.language-toggle {
+    margin-bottom: 40px;
+    text-align: right;
+    font-size: 15px;
+}
+
+.lang-btn {
+    background: none;
+    border: none;
+    padding: 0;
+    font-family: inherit;
+    font-size: inherit;
+    color: #0051ba;
+    text-decoration: underline;
+    cursor: pointer;
+    margin-left: 15px;
+}
+
+.lang-btn.active {
+    color: #000;
+    text-decoration: none;
+    font-weight: 700;
+    cursor: default;
+}
+
+h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    font-size: 18px;
+    font-style: italic;
+    color: #0051ba;
+    margin-bottom: 30px;
+}
+
+h2 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-top: 40px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+}
+
+h3 {
+    font-size: 15px;
+    font-weight: 700;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+p,
+li,
+.achievement,
+.date {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+a {
+    color: #0051ba;
+    text-decoration: underline;
+    font-size: inherit;
+}
+
+a:hover {
+    color: #003a7a;
+}
+
+.contact-links {
+    margin-bottom: 30px;
+}
+
+.contact-links a {
+    margin-right: 20px;
+}
+
+ul {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.experience-item {
+    margin-bottom: 30px;
+}
+
+.job-header {
+    margin-bottom: 5px;
+}
+
+.job-title {
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.company {
+    color: #0051ba;
+}
+
+.date {
+    color: #888;
+    margin-left: 10px;
+}
+
+.achievement {
+    margin-top: 5px;
+    color: #444;
+}
+
+.site-footer {
+    margin-top: 80px;
+    padding-bottom: 40px;
+}
+
+.site-footer hr {
+    border: 0;
+    border-top: 1px solid #eee;
+    margin-bottom: 20px;
+}
+
+.site-footer p {
+    font-size: 14px;
+    color: #888;
+    font-style: italic;
+}
